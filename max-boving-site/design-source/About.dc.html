@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>About Max Boving</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FFFFFF}
+:root{--ink:oklch(23.7% 0.028 245);--slate:oklch(48.1% 0.027 242);--fog:oklch(97.1% 0.005 229);--sky:oklch(95.7% 0.018 238);--pacific:oklch(83.1% 0.072 239);--deep:oklch(38.3% 0.088 247);--track:oklch(94.0% 0.008 237);--line:oklch(23.7% 0.028 245 / 0.14)}
+a{color:#1C64A3}a:hover{color:var(--deep)}
+a:focus-visible{outline:3px solid var(--pacific);outline-offset:2px}
+</style>
+</helmet>
+<div style="font-family:'Nunito',system-ui,sans-serif;color:var(--ink);background:#FFFFFF;font-size:17px;line-height:1.6">
+
+<header style="max-width:1240px;margin:0 auto;padding:22px 32px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between">
+<a href="Main.dc.html" style="font-family:'Nunito',sans-serif;font-size:21px;font-weight:600;color:var(--ink);text-decoration:none;letter-spacing:-0.3px">Max Boving</a>
+<nav style="display:flex;flex-wrap:wrap;gap:8px;align-items:center">
+<a href="Main.dc.html" style="color:var(--ink);text-decoration:none;padding:10px 14px">Home</a>
+<a href="About.dc.html" aria-current="page" style="color:var(--ink);text-decoration:underline;text-underline-offset:6px;padding:10px 14px">About</a>
+<a href="Main.dc.html" style="background:{{accent}};color:#FFFFFF;text-decoration:none;padding:11px 18px;border-radius:12px;font-weight:500">Book a free call</a>
+</nav>
+</header>
+
+<section style="max-width:1240px;margin:0 auto;padding:72px 32px 104px">
+<h1 style="font-family:'Nunito',sans-serif;font-weight:700;font-size:clamp(44px,6vw,84px);line-height:1;letter-spacing:-0.035em;margin:0 0 56px">About me</h1>
+<div style="display:flex;flex-wrap:wrap;gap:56px;align-items:flex-start">
+<div style="flex:1 1 320px;min-width:0;max-width:440px">
+<div style="aspect-ratio:4/5;background:var(--track);border-radius:16px;display:flex;align-items:center;justify-content:center;color:var(--slate);font-size:15px;text-align:center;padding:24px;box-sizing:border-box">Your photo, ideally a natural shot around San Clemente or at a shop</div>
+</div>
+<div style="flex:1.4 1 460px;min-width:0;display:flex;flex-direction:column;gap:22px;font-size:19px;line-height:1.65;max-width:36em">
+<p style="margin:0">I'm Max Boving. I recently graduated from the University of Arizona with a degree in Information Sciences, an emphasis in data science, and a minor in business administration. These days I live in San Clemente.</p>
+<p style="margin:0">Over the last couple of years I've worked hands-on with AI and data on real projects: replacing a university department's spreadsheets with one central system, building tools that answer questions using a company's own information, and automating the repetitive work that slows teams down.</p>
+<p style="margin:0;color:var(--slate)">[A sentence or two in your own words about why you want to work with local businesses.]</p>
+<p style="margin:0">When I'm not working, you'll usually find me surfing or out on the golf course.</p>
+</div>
+</div>
+</section>
+
+<section style="background:var(--fog);padding:88px 32px">
+<div style="max-width:1240px;margin:0 auto">
+<div style="display:flex;flex-wrap:wrap;gap:12px 32px;align-items:baseline;justify-content:space-between;margin-bottom:28px">
+<h2 style="font-family:'Nunito',sans-serif;font-weight:700;font-size:clamp(28px,3vw,40px);letter-spacing:-0.8px;line-height:1.15;margin:0">Resume</h2>
+<a href="https://maxboving.com/MaxBov_Resume_august.pdf" style="font-weight:600">Download the PDF</a>
+</div>
+<div style="width:100%;max-width:880px;aspect-ratio:8.5/11;margin:0 auto;background:#FFFFFF;border:2px dashed var(--line);border-radius:12px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;padding:32px;box-sizing:border-box;color:var(--slate)">
+<div style="font-weight:700;font-size:20px;color:var(--ink)">Note: PDF render goes here</div>
+<div style="font-size:15px;max-width:32em">Embed the resume PDF in this space on the live site, for example with an iframe or embed tag pointing to MaxBov_Resume_august.pdf.</div>
+</div>
+</div>
+</section>
+
+<footer style="max-width:1240px;margin:0 auto;padding:40px 32px 56px;color:var(--slate);font-size:15px">
+Max Boving, IT and AI for businesses in Orange County and North San Diego County
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"accent":{"editor":"color","default":"#1C64A3","options":["#1C64A3","#1F6E8C","#3C5BA9"]},"$preview":{"width":1440,"height":2500}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return { accent: this.props.accent ?? '#1C64A3' };
+  }
+}
+</script>
+</body>
+</html>

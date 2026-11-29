@@ -1,13 +1,13 @@
 # maxboving.com
 
-Personal portfolio for Max Boving, built as a dependency-free static site.
+Portfolio site for Max Boving. The GitHub Pages deployment serves the static files in `max-boving-site/`.
 
 ## Local preview
 
-Open `index.html` directly, or serve the directory with any static server:
+Serve the deployment directory with any static server:
 
 ```sh
-python3 -m http.server 8000
+python3 -m http.server 8000 --directory max-boving-site
 ```
 
 ## GitHub Pages
@@ -18,6 +18,6 @@ The included workflow deploys the repository to GitHub Pages on every push to `m
 2. Add `maxboving.com` as the custom domain in the Pages settings.
 3. At your DNS provider, point the apex domain at GitHub Pages using GitHub’s current A records, and add a CNAME for `www` to your GitHub Pages hostname.
 
-## Personal links
+## Site content
 
-Update the LinkedIn, GitHub, and Cal.com URLs in `index.html` if your handles or scheduling provider differ. The profile image is stored as `portrait.jpg`, and the resume is `MaxBov_Resume_august.pdf`.
+Edit `max-boving-site/index.html` and `max-boving-site/about.html`. The booking buttons link to `https://cal.com/maxboving/intro-quick-chat`. The About page uses `max-boving-site/portrait.jpg` and previews `max-boving-site/Max_Boving_Software_Engineer.pdf` with PDF.js, falling back to the browser's PDF viewer.

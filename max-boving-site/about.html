@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Learn about Max Boving, his work with data and AI, and why he helps local small businesses. Preview and download his resume.">
+<title>About Max Boving</title>
+<link rel="describedby" href="llms.txt">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js" defer></script>
+<script src="resume-viewer.js" defer></script>
+<style>
+body{margin:0;background:#FFFFFF}
+:root{--ink:oklch(23.7% 0.028 245);--slate:oklch(48.1% 0.027 242);--fog:oklch(97.1% 0.005 229);--sky:oklch(95.7% 0.018 238);--pacific:oklch(83.1% 0.072 239);--deep:oklch(38.3% 0.088 247);--track:oklch(94.0% 0.008 237);--line:oklch(23.7% 0.028 245 / 0.14)}
+a{color:#1C64A3}a:hover{color:var(--deep)}
+a:focus-visible{outline:3px solid var(--pacific);outline-offset:2px}
+.pdf-viewer{max-width:880px;margin:0 auto;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--fog)}
+.pdf-toolbar{display:none;align-items:center;gap:12px;flex-wrap:wrap;padding:12px 16px;border-bottom:1px solid var(--line);background:#fff;font-size:15px}
+.pdf-button{border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);min-width:40px;min-height:40px;cursor:pointer;font:inherit}
+.pdf-button:disabled{opacity:.4;cursor:default}
+.pdf-toolbar-spacer{flex:1}
+.pdf-canvas-wrap{display:none;justify-content:center;overflow:auto;padding:24px}
+#pdf-canvas{display:block;max-width:100%;height:auto;background:#fff;box-shadow:0 8px 24px rgb(0 0 0 / 12%)}
+.pdf-native-fallback{display:block;width:100%;height:min(1100px,85vh);border:0;background:#fff}
+.pdf-status{margin:0;padding:10px 16px;font-size:14px;color:var(--slate);background:#fff}
+.pdf-viewer--ready .pdf-toolbar,.pdf-viewer--ready .pdf-canvas-wrap{display:flex}
+.pdf-viewer--ready .pdf-native-fallback{display:none}
+@media(max-width:600px){.pdf-canvas-wrap{padding:12px}.pdf-native-fallback{height:70vh}}
+</style>
+</head>
+<body>
+<div style="font-family:'Nunito',system-ui,sans-serif;color:var(--ink);background:#FFFFFF;font-size:17px;line-height:1.6">
+
+<header style="max-width:1240px;margin:0 auto;padding:22px 32px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between">
+<a href="index.html" style="font-family:'Nunito',sans-serif;font-size:21px;font-weight:600;color:var(--ink);text-decoration:none;letter-spacing:-0.3px">Max Boving</a>
+<nav style="display:flex;flex-wrap:wrap;gap:8px;align-items:center">
+<a href="index.html" style="color:var(--ink);text-decoration:none;padding:10px 14px">Home</a>
+<a href="about.html" aria-current="page" style="color:var(--ink);text-decoration:underline;text-underline-offset:6px;padding:10px 14px">About</a>
+<a href="https://cal.com/maxboving/intro-quick-chat" style="background:#1C64A3;color:#FFFFFF;text-decoration:none;padding:11px 18px;border-radius:12px;font-weight:500">Book a free call</a>
+</nav>
+</header>
+
+<section id="about-me" style="max-width:1240px;margin:0 auto;padding:72px 32px 104px">
+<h1 style="font-family:'Nunito',sans-serif;font-weight:700;font-size:clamp(44px,6vw,84px);line-height:1;letter-spacing:-0.035em;margin:0 0 56px">About me</h1>
+<div style="display:flex;flex-wrap:wrap;gap:56px;align-items:flex-start">
+<div style="flex:1 1 320px;min-width:0;max-width:440px">
+<img src="portrait.jpg" alt="Max Boving" style="width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:16px;display:block">
+</div>
+<div style="flex:1.4 1 460px;min-width:0;display:flex;flex-direction:column;gap:22px;font-size:19px;line-height:1.65;max-width:36em">
+<p style="margin:0">I'm Max Boving. I recently graduated from the University of Arizona with a degree in Information Sciences, an emphasis in data science, and a minor in business administration. These days I live in San Clemente.</p>
+<p style="margin:0">Over the last couple of years I've worked hands-on with AI and data on real projects: replacing a university department's spreadsheets with one central system, building tools that answer questions using a company's own information, and automating the repetitive work that slows teams down.</p>
+<p style="margin:0;color:var(--slate)">I want to work with local small businesses because many haven't had the time or support to make use of newer tools. Helping them save time, serve customers better, and stay competitive feels like a direct way to make a positive impact in my community.</p>
+<p style="margin:0">When I'm not working, you'll usually find me surfing or out on the golf course.</p>
+</div>
+</div>
+</section>
+
+<section id="resume" style="background:var(--fog);padding:88px 32px">
+<div style="max-width:1240px;margin:0 auto">
+<div style="display:flex;flex-wrap:wrap;gap:12px 32px;align-items:baseline;justify-content:space-between;margin-bottom:28px">
+<h2 style="font-family:'Nunito',sans-serif;font-weight:700;font-size:clamp(28px,3vw,40px);letter-spacing:-0.8px;line-height:1.15;margin:0">Resume</h2>
+<a href="Max_Boving_Software_Engineer.pdf" download style="font-weight:600">Download the PDF</a>
+</div>
+<div class="pdf-viewer" aria-label="Max Boving resume preview">
+<div class="pdf-toolbar" aria-label="Resume preview controls">
+<button class="pdf-button" id="pdf-prev" type="button" aria-label="Previous resume page">←</button>
+<span><span id="pdf-page">1</span> / <span id="pdf-pages">—</span></span>
+<button class="pdf-button" id="pdf-next" type="button" aria-label="Next resume page">→</button>
+<span class="pdf-toolbar-spacer"></span>
+<button class="pdf-button" id="pdf-zoom-out" type="button" aria-label="Zoom out">−</button>
+<button class="pdf-button" id="pdf-zoom-in" type="button" aria-label="Zoom in">+</button>
+</div>
+<div class="pdf-canvas-wrap"><canvas id="pdf-canvas"></canvas></div>
+<object class="pdf-native-fallback" data="Max_Boving_Software_Engineer.pdf" type="application/pdf" aria-label="Max Boving resume">
+<p>Open the <a href="Max_Boving_Software_Engineer.pdf">resume PDF</a> directly.</p>
+</object>
+<p class="pdf-status" id="pdf-status" role="status">Loading resume preview…</p>
+</div>
+</div>
+</section>
+
+<footer style="max-width:1240px;margin:0 auto;padding:40px 32px 56px;color:var(--slate);font-size:15px">
+Max Boving, IT and AI for businesses in Orange County and North San Diego County
+</footer>
+</div>
+</body>
+</html>

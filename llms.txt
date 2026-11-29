@@ -1,19 +1,21 @@
-# Max Boving
+# Max Boving — IT and AI for local businesses
 
-> Personal portfolio for Max Boving, an AI and data engineer working across data science, software engineering, and applied AI.
+> Max Boving helps small businesses in Orange County and North San Diego County use practical IT, data, and AI tools to save time and serve customers better. He is based in San Clemente, California.
 
-## About
+Base URL: https://maxboving.com/
 
-Max builds practical systems from complex data and software problems, with experience across environmental research, legal education, business analytics, predictive modeling, RAG systems, data pipelines, APIs, and cloud infrastructure.
+For a quick summary of Max and the services he offers, start with the homepage introduction and "How I help" section. For his background and motivation, use the About page. The resume PDF is the detailed source for education and work history.
 
-## Selected work
+## Key information
 
-- Projects: CEO intelligence assistant, environmental data and AI platform, autonomous agentic trading bot, and AI surf technique coach.
-- Experience: AI customer support platform, jury simulation and trial intelligence, and data quality and governance platform.
-- [Resume PDF](https://maxboving.com/MaxBov_Resume_june.pdf): June 2026 resume and downloadable PDF.
+- [Who Max is and where he works](index.html#intro): Homepage summary, location, and invitation to talk.
+- [Problems Max helps businesses solve](index.html#help): Examples of duplicate data entry, scattered records, missed customer inquiries, online visibility, reporting, and routine tasks.
+- [About Max](about.html#about-me): Education, selected work, reason for helping local businesses, and personal background.
+- [References](index.html#references): Testimonials from people Max has worked with.
 
-## Links
+## Contact and credentials
 
-- [LinkedIn](https://www.linkedin.com/in/max-boving/)
-- [GitHub](https://github.com/maxboving)
-- [Portfolio](https://maxboving.com/)
+- [Call details](index.html#call): What the free introductory call covers and the areas Max serves.
+- [Schedule a call](https://cal.com/maxboving/intro-quick-chat): Max's existing Cal.com booking event.
+- [Resume preview and download](about.html#resume): On-page preview with a link to download the current PDF.
+- [Resume PDF](Max_Boving_Software_Engineer.pdf): Current resume file.
