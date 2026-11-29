@@ -11,7 +11,8 @@
 <script src="resume-viewer.js" defer></script>
 <style>
 body{margin:0;background:#FFFFFF}
-:root{--ink:oklch(23.7% 0.028 245);--slate:oklch(48.1% 0.027 242);--fog:oklch(97.1% 0.005 229);--sky:oklch(95.7% 0.018 238);--pacific:oklch(83.1% 0.072 239);--deep:oklch(38.3% 0.088 247);--track:oklch(94.0% 0.008 237);--line:oklch(23.7% 0.028 245 / 0.14)}
+:root{--ink:oklch(23.7% 0.028 245);--slate:oklch(48.1% 0.027 242);--fog:oklch(97.1% 0.005 229);--sky:oklch(95.7% 0.018 238);--pacific:oklch(83.1% 0.072 239);--deep:oklch(38.3% 0.088 247);--track:oklch(94.0% 0.008 237);--line:oklch(23.7% 0.028 245 / 0.14);--gutter:clamp(24px,5vw,64px)}
+*,*::before,*::after{box-sizing:border-box}
 a{color:#1C64A3}a:hover{color:var(--deep)}
 a:focus-visible{outline:3px solid var(--pacific);outline-offset:2px}
 .pdf-viewer{max-width:880px;margin:0 auto;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--fog)}
@@ -29,9 +30,9 @@ a:focus-visible{outline:3px solid var(--pacific);outline-offset:2px}
 </style>
 </head>
 <body>
-<div style="font-family:'Nunito',system-ui,sans-serif;color:var(--ink);background:#FFFFFF;font-size:17px;line-height:1.6">
+<div style="font-family:'Nunito',system-ui,sans-serif;color:var(--ink);background:#FFFFFF;font-size:16px;line-height:1.6">
 
-<header style="max-width:1240px;margin:0 auto;padding:22px 32px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between">
+<header style="max-width:1180px;margin:0 auto;padding:20px var(--gutter);display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between">
 <a href="index.html" style="font-family:'Nunito',sans-serif;font-size:21px;font-weight:600;color:var(--ink);text-decoration:none;letter-spacing:-0.3px">Max Boving</a>
 <nav style="display:flex;flex-wrap:wrap;gap:8px;align-items:center">
 <a href="index.html" style="color:var(--ink);text-decoration:none;padding:10px 14px">Home</a>
@@ -40,13 +41,13 @@ a:focus-visible{outline:3px solid var(--pacific);outline-offset:2px}
 </nav>
 </header>
 
-<section id="about-me" style="max-width:1240px;margin:0 auto;padding:72px 32px 104px">
-<h1 style="font-family:'Nunito',sans-serif;font-weight:700;font-size:clamp(44px,6vw,84px);line-height:1;letter-spacing:-0.035em;margin:0 0 56px">About me</h1>
-<div style="display:flex;flex-wrap:wrap;gap:56px;align-items:flex-start">
-<div style="flex:1 1 320px;min-width:0;max-width:440px">
+<section id="about-me" style="max-width:1180px;margin:0 auto;padding:64px var(--gutter) 80px">
+<h1 style="font-family:'Nunito',sans-serif;font-weight:700;font-size:clamp(40px,5vw,64px);line-height:1;letter-spacing:-0.035em;margin:0 0 40px">About me</h1>
+<div style="display:flex;flex-wrap:wrap;gap:40px;align-items:flex-start">
+<div style="flex:1 1 300px;min-width:0;max-width:360px">
 <img src="portrait.jpg" alt="Max Boving" style="width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:16px;display:block">
 </div>
-<div style="flex:1.4 1 460px;min-width:0;display:flex;flex-direction:column;gap:22px;font-size:19px;line-height:1.65;max-width:36em">
+<div style="flex:1.4 1 440px;min-width:0;display:flex;flex-direction:column;gap:18px;font-size:17px;line-height:1.65;max-width:38em">
 <p style="margin:0">I'm Max Boving. I recently graduated from the University of Arizona with a degree in Information Sciences, an emphasis in data science, and a minor in business administration. These days I live in San Clemente.</p>
 <p style="margin:0">Over the last couple of years I've worked hands-on with AI and data on real projects: replacing a university department's spreadsheets with one central system, building tools that answer questions using a company's own information, and automating the repetitive work that slows teams down.</p>
 <p style="margin:0;color:var(--slate)">I want to work with local small businesses because many haven't had the time or support to make use of newer tools. Helping them save time, serve customers better, and stay competitive feels like a direct way to make a positive impact in my community.</p>
@@ -55,8 +56,8 @@ a:focus-visible{outline:3px solid var(--pacific);outline-offset:2px}
 </div>
 </section>
 
-<section id="resume" style="background:var(--fog);padding:88px 32px">
-<div style="max-width:1240px;margin:0 auto">
+<section id="resume" style="background:var(--fog);padding:72px var(--gutter)">
+<div style="max-width:1052px;margin:0 auto">
 <div style="display:flex;flex-wrap:wrap;gap:12px 32px;align-items:baseline;justify-content:space-between;margin-bottom:28px">
 <h2 style="font-family:'Nunito',sans-serif;font-weight:700;font-size:clamp(28px,3vw,40px);letter-spacing:-0.8px;line-height:1.15;margin:0">Resume</h2>
 <a href="Max_Boving_Software_Engineer.pdf" download style="font-weight:600">Download the PDF</a>
@@ -79,7 +80,7 @@ a:focus-visible{outline:3px solid var(--pacific);outline-offset:2px}
 </div>
 </section>
 
-<footer style="max-width:1240px;margin:0 auto;padding:40px 32px 56px;color:var(--slate);font-size:15px">
+<footer style="max-width:1180px;margin:0 auto;padding:40px var(--gutter) 56px;color:var(--slate);font-size:15px">
 Max Boving, IT and AI for businesses in Orange County and North San Diego County
 </footer>
 </div>
